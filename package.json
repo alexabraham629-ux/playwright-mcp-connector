@@ -1,0 +1,6 @@
+{
+  "name": "playwright-mcp-connector",
+  "private": true,
+  "scripts": { "start": "node gateway.js" },
+  "dependencies": { "@playwright/mcp": "0.0.87" }
+}

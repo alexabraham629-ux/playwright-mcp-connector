@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: playwright-mcp
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: ACCESS_TOKEN
+        sync: false
